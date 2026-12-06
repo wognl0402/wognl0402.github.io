@@ -1,6 +1,16 @@
 // Add or edit projects here. They render in order.
 window.PROJECTS = [
   {
+    video: "images/g1motion_dance.mp4",
+    title: "G1Motion: Distributed Multi-Humanoid Teleoperation and Motion Orchestration",
+    subtitleHtml: "Mopel Kitele, <b>Jaehwi Jang</b> @ LIDAR Lab, Georgia Tech",
+    description: "A platform for teleoperating and coordinating a fleet of Unitree G1 humanoids. One operator drives one or two G1s with a MOXI IMU suit, or three G1s with a PICO headset, while each robot runs the SONIC whole-body controller onboard. The same fleet also executes synchronized, scheduled motions. I worked on the fleet management dashboard, controller interfaces, motion-library curation, and hardware experiments.",
+    links: [
+      { label: "Project Page", url: "https://proximafortuna.github.io/G1Motion-Portfolio/" },
+      { label: "Code", url: "https://github.com/ProximaFortuna/G1motion" },
+    ],
+  },
+  {
     image: "images/retarget.gif",
     title: "Humanoid control with AMASS dataset (IsaacLab)",
     description: "Retargeting human motion to various humanoid platforms using the AMASS dataset. Validated in IsaacLab training for scalable humanoid locomotion and manipulation.",

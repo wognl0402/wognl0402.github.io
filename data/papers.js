@@ -13,7 +13,19 @@ window.PAPERS = [
     ],
   },
   {
-    image: "images/2026_Opt2VLA.png",
+    video: "images/2026_arXiv_HumanoidSRL.mp4",
+    title: "Humanoid SRL: Augmenting Humanoids with Supernumerary Limbs for Coordinated Loco-Manipulation",
+    authors: ["Fukang Liu", "Feiyang Wu", "Paul Barsa*", "Jaehwi Jang*", "Akshat Jain", "Zhigen Zhao", "Yipu Chen", "Zhaoyuan Gu", "Nikhil Vemuri", "Anshul Chandaliya", "Kaijie Zhu", "Sean Lublinsky", "Matthew Zhu", "Tony G. Chen", "Ye Zhao"],
+    boldAuthors: ["Jaehwi Jang*"],
+    equalNote: "*- authors contributed equally",
+    venue: "Preprint, 2026",
+    links: [
+      { label: "Project Page", url: "https://humanoid-srl.github.io" },
+      { label: "arXiv", url: "https://arxiv.org/abs/2610.25628" },
+    ],
+  },
+  {
+    video: "images/2026_arXiv_Opt2VLA.mp4",
     title: "Opt2VLA: Force-Aware Vision-Language-Action for Contact-Rich Humanoid Whole-Body Manipulation",
     authors: ["Fukang Liu*", "Yipu Chen*", "Jaehwi Jang", "Danfei Xu", "Zsolt Kira", "Ye Zhao"],
     boldAuthors: ["Jaehwi Jang"],
